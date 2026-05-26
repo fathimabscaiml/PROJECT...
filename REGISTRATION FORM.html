@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>NGO Registration Form</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #31065c;
+background: linear-gradient(90deg, rgb(29, 2, 37) 0%, rgb(134, 76, 161) 35%, rgb(86, 4, 102) 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-container {
+           background: #edebe6;
+background: linear-gradient(90deg, rgb(223, 218, 225) 0%, rgb(152, 218, 230) 35%, rgb(227, 217, 231) 100%);
+            width: 450px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .form-container h2 {
+            text-align: center;
+            color: #2e7d32;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+            color: #333;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .row {
+            display: flex;
+            gap: 10px;
+        }
+
+        .row div {
+            flex: 1;
+        }
+
+        .checkbox {
+            margin-top: 15px;
+        }
+
+        .checkbox input {
+            width: auto;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            background: #015170;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>NGO Registration</h2>
+
+    <form>
+        <label>NGO Name</label>
+        <input type="text" placeholder="Enter NGO name" required>
+
+        <label>Registration Number</label>
+        <input type="text" placeholder="Enter registration number" required>
+
+        <div class="row">
+            <div>
+                <label>Email</label>
+                <input type="email" placeholder="Enter email" required>
+            </div>
+            <div>
+                <label>Phone</label>
+                <input type="tel" placeholder="Enter phone number" required>
+            </div>
+        </div>
+
+        <label>NGO Type</label>
+        <select>
+            <option>Select type</option>
+            <option>Charitable Trust</option>
+            <option>Society</option>
+            <option>Non-Profit Organization</option>
+            <option>Foundation</option>
+        </select>
+
+        <label>Address</label>
+        <textarea placeholder="Enter NGO address"></textarea>
+
+        <label>Year of Establishment</label>
+        <input type="number" placeholder="Enter year">
+
+        <div class="checkbox">
+            <input type="checkbox" required>
+            I confirm that the above information is true
+        </div>
+
+        <button type="submit">Register NGO</button>
+    </form>
+</div>
+
+</body>
+</html>
